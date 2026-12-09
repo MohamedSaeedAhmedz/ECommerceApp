@@ -6,6 +6,11 @@
 	objectVersion = 110;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		056AA30330C6FB7300D6D41C /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = 056AA30230C6FB7300D6D41C /* FirebaseAuth */; };
+		056AA30530C6FB7300D6D41C /* FirebaseCore in Frameworks */ = {isa = PBXBuildFile; productRef = 056AA30430C6FB7300D6D41C /* FirebaseCore */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		056AA2C530C5903300D6D41C /* ECommerceApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ECommerceApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -22,6 +27,8 @@
 		056AA2C230C5903300D6D41C /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			files = (
+				056AA30530C6FB7300D6D41C /* FirebaseCore in Frameworks */,
+				056AA30330C6FB7300D6D41C /* FirebaseAuth in Frameworks */,
 			);
 		};
 /* End PBXFrameworksBuildPhase section */
@@ -60,6 +67,10 @@
 				056AA2C730C5903300D6D41C /* ECommerceApp */,
 			);
 			name = ECommerceApp;
+			packageProductDependencies = (
+				056AA30230C6FB7300D6D41C /* FirebaseAuth */,
+				056AA30430C6FB7300D6D41C /* FirebaseCore */,
+			);
 			productName = ECommerceApp;
 			productReference = 056AA2C530C5903300D6D41C /* ECommerceApp.app */;
 			productType = "com.apple.product-type.application";
@@ -88,6 +99,9 @@
 			);
 			mainGroup = 056AA2BC30C5903300D6D41C;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				056AA30130C6FB7300D6D41C /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 056AA2C630C5903300D6D41C /* Products */;
 			projectDirPath = "";
@@ -320,6 +334,30 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		056AA30130C6FB7300D6D41C /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 12.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		056AA30230C6FB7300D6D41C /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 056AA30130C6FB7300D6D41C /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+		056AA30430C6FB7300D6D41C /* FirebaseCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 056AA30130C6FB7300D6D41C /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseCore;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 056AA2BD30C5903300D6D41C /* Project object */;
 	validationLevel = 1;
